@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.4.2](https://github.com/unfunco/meta/compare/v0.4.1...v0.4.2) (2026-12-12)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#37](https://github.com/unfunco/meta/issues/37)) ([ead47f1](https://github.com/unfunco/meta/commit/ead47f105d6197be4145a0cea2e9ccf16b778c4c))
+
+
+### 🧹 Miscellaneous
+
+* Bump actions/setup-go from 7.0.0 to 7.1.0 ([#35](https://github.com/unfunco/meta/issues/35)) ([f7fc3e7](https://github.com/unfunco/meta/commit/f7fc3e7fabfe11cae2dfc1aa482efad3a6dae09e))
+* Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.1 ([#36](https://github.com/unfunco/meta/issues/36)) ([0210470](https://github.com/unfunco/meta/commit/02104709074b8c91c9bafba509ea16ae2f097ee9))
+* Standardise changelog emoji sections ([#33](https://github.com/unfunco/meta/issues/33)) ([eaf2215](https://github.com/unfunco/meta/commit/eaf2215f4860d4b187449bb6b03d2744c58fd163))
+
 ## [0.4.1](https://github.com/unfunco/meta/compare/v0.4.0...v0.4.1) (2026-11-08)
 
 
