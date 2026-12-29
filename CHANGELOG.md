@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.4.2](https://github.com/unfunco/meta/compare/v0.4.1...v0.4.2) (2026-12-29)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#37](https://github.com/unfunco/meta/issues/37)) ([ead47f1](https://github.com/unfunco/meta/commit/ead47f105d6197be4145a0cea2e9ccf16b778c4c))
+
+
+### 🧹 Miscellaneous
+
+* Bump actions/setup-go from 7.0.0 to 7.1.0 ([#35](https://github.com/unfunco/meta/issues/35)) ([f7fc3e7](https://github.com/unfunco/meta/commit/f7fc3e7fabfe11cae2dfc1aa482efad3a6dae09e))
+* Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.1 ([#36](https://github.com/unfunco/meta/issues/36)) ([0210470](https://github.com/unfunco/meta/commit/02104709074b8c91c9bafba509ea16ae2f097ee9))
+* Bump aws-actions/configure-aws-credentials from 6.3.1 to 6.3.2 ([#38](https://github.com/unfunco/meta/issues/38)) ([c098772](https://github.com/unfunco/meta/commit/c09877207188ea764566e833dd33819c54521cba))
+* Bump aws-actions/configure-aws-credentials from 6.3.2 to 6.3.3 ([#40](https://github.com/unfunco/meta/issues/40)) ([6efaddf](https://github.com/unfunco/meta/commit/6efaddfdb9be7e6e055d3069a5366a4b0e94477d))
+* Bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 ([#41](https://github.com/unfunco/meta/issues/41)) ([f39fe9e](https://github.com/unfunco/meta/commit/f39fe9e2d2e744431a3e6f8e953c3a12f00e8692))
+* Bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([#39](https://github.com/unfunco/meta/issues/39)) ([cd12c8d](https://github.com/unfunco/meta/commit/cd12c8df379c60b1b6893af1bc9508bbaa99da2e))
+* Bump googleapis/release-please-action from 5.0.2 to 5.0.4 ([#42](https://github.com/unfunco/meta/issues/42)) ([ee939ae](https://github.com/unfunco/meta/commit/ee939aecd003a280e6d1c54644f21354501f3ccd))
+* Standardise changelog emoji sections ([#33](https://github.com/unfunco/meta/issues/33)) ([eaf2215](https://github.com/unfunco/meta/commit/eaf2215f4860d4b187449bb6b03d2744c58fd163))
+
 ## [0.4.1](https://github.com/unfunco/meta/compare/v0.4.0...v0.4.1) (2026-11-08)
 
 
