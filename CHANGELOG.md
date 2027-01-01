@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.0](https://github.com/unfunco/meta/compare/v0.4.2...v0.5.0) (2027-01-01)
+
+
+### 🎉 New features
+
+* Add reusable default ruleset ([#43](https://github.com/unfunco/meta/issues/43)) ([15e4278](https://github.com/unfunco/meta/commit/15e42785afee41b0336a0b27bde95f73676cf0b2))
+
+
+### ⚙️ Continuous integration
+
+* Standardise Dependabot configuration ([#45](https://github.com/unfunco/meta/issues/45)) ([3dd57f1](https://github.com/unfunco/meta/commit/3dd57f1d8645bb0e991e7872d837cb42a9f464b1))
+
 ## [0.4.2](https://github.com/unfunco/meta/compare/v0.4.1...v0.4.2) (2026-12-29)
 
 
